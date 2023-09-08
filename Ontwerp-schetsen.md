@@ -1,0 +1,7 @@
+![20230908_081552172_iOS](https://github.com/SamaraFellaDina/your-tribe-profile-card/assets/144009778/96692b14-46c7-4618-b41c-68ee0d9121df)
+![20230908_081557959_iOS](https://github.com/SamaraFellaDina/your-tribe-profile-card/assets/144009778/340d4d03-17ca-4175-9817-688a01dbb4bb)
+![20230908_081503195_iOS](https://github.com/SamaraFellaDina/your-tribe-profile-card/assets/144009778/30e8eaa1-1db3-49f1-9789-b34f90dfa534)
+![20230908_081511369_iOS](https://github.com/SamaraFellaDina/your-tribe-profile-card/assets/144009778/c9184aad-549c-4d31-ba2f-3c0c8b40d293)
+![20230908_081519766_iOS](https://github.com/SamaraFellaDina/your-tribe-profile-card/assets/144009778/f0772073-6eb2-438b-8fd9-1792d9db3dbd)
+![20230908_081533031_iOS](https://github.com/SamaraFellaDina/your-tribe-profile-card/assets/144009778/704ed203-ac11-418f-a119-53214c5de0e1)
+![20230908_081540623_iOS](https://github.com/SamaraFellaDina/your-tribe-profile-card/assets/144009778/45775e65-26df-464d-a648-a3b9320a84df)
